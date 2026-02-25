@@ -1,0 +1,321 @@
+{
+  "purificationMethods": [
+    {
+      "id": "pm-0001-0000-0000-000000000001",
+      "name": "Boiling",
+      "resourceTier": "none",
+      "summary": "Kills all bacteria and viruses. Needs fire and a pot.",
+      "effectivenessLevel": "high",
+      "removesPathogens": {
+        "bacteria": true,
+        "viruses": true,
+        "protozoa": true,
+        "sediment": false,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "Pot or metal container", "illustrationAsset": "icon_pot"},
+        {"name": "Heat source (fire, stove, or coals)", "illustrationAsset": "icon_fire"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "Fill a clean pot or container with water from your source.", "illustrationAsset": "step_boil_1"},
+        {"stepNumber": 2, "text": "Place on heat source and bring to a full, rolling boil.", "illustrationAsset": "step_boil_2"},
+        {"stepNumber": 3, "text": "Maintain a rolling boil for 1 minute. If you are above 2,000 meters (6,500 feet) in altitude, boil for 3 minutes.", "illustrationAsset": "step_boil_3"},
+        {"stepNumber": 4, "text": "Remove from heat. Cover the pot and allow to cool naturally. Do not remove the lid while cooling.", "illustrationAsset": "step_boil_4"},
+        {"stepNumber": 5, "text": "Pour cooled water into a clean, covered container for storage. Do not touch the inside of the container.", "illustrationAsset": "step_boil_5"}
+      ],
+      "limitations": "Does not remove chemicals, heavy metals, pesticides, or salt. If water smells of fuel, chemicals, or sewage, find a different source. Boiling cannot make chemically contaminated water safe.",
+      "warnings": "Never drink water that smells of chemicals or fuel even after boiling.",
+      "altitudeNote": "Above 2,000 meters (6,500 feet), water boils at a lower temperature. Boil for 3 minutes to ensure pathogens are killed.",
+      "dosageTable": null,
+      "illustrationAsset": "method_boiling",
+      "sortOrder": 1
+    },
+    {
+      "id": "pm-0002-0000-0000-000000000002",
+      "name": "Solar Disinfection (SODIS)",
+      "resourceTier": "none",
+      "summary": "Uses UV sunlight to kill pathogens. Needs clear bottles and sun.",
+      "effectivenessLevel": "medium",
+      "removesPathogens": {
+        "bacteria": true,
+        "viruses": true,
+        "protozoa": true,
+        "sediment": false,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "Clear PET plastic or glass bottle (1-2 liters)", "illustrationAsset": "icon_bottle"},
+        {"name": "Direct sunlight", "illustrationAsset": "icon_sun"},
+        {"name": "Reflective surface (optional, increases effectiveness)", "illustrationAsset": "icon_foil"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "Fill a clear plastic (PET) or glass bottle with water. The water must be clear enough to read a newspaper through it. If water is cloudy, filter it through a cloth first.", "illustrationAsset": "step_sodis_1"},
+        {"stepNumber": 2, "text": "Seal the bottle tightly. Shake for 20 seconds to oxygenate the water.", "illustrationAsset": "step_sodis_2"},
+        {"stepNumber": 3, "text": "Place the bottle on a reflective surface (corrugated metal roof, aluminum foil) in direct sunlight.", "illustrationAsset": "step_sodis_3"},
+        {"stepNumber": 4, "text": "Leave in direct sunlight for at least 6 hours. If the sky is more than 50% cloudy, leave for 2 full days.", "illustrationAsset": "step_sodis_4"}
+      ],
+      "limitations": "Only works with clear (low-turbidity) water. Completely ineffective in cloudy conditions for single-day treatment. Does not remove chemicals or heavy metals. Effectiveness is reduced in bottles larger than 2 liters.",
+      "warnings": null,
+      "altitudeNote": null,
+      "dosageTable": null,
+      "illustrationAsset": "method_sodis",
+      "sortOrder": 2
+    },
+    {
+      "id": "pm-0003-0000-0000-000000000003",
+      "name": "Chlorine Tablet Treatment",
+      "resourceTier": "basic",
+      "summary": "Chemical tablets that kill germs. Wait 30 minutes before drinking.",
+      "effectivenessLevel": "high",
+      "removesPathogens": {
+        "bacteria": true,
+        "viruses": true,
+        "protozoa": false,
+        "sediment": false,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "Chlorine water purification tablets (Aquatabs, Waterguard, or similar)", "illustrationAsset": "icon_tablets"},
+        {"name": "Clean container", "illustrationAsset": "icon_container"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "Read the dosage instructions on your specific chlorine tablet package. Standard dose is typically 1 tablet per liter (1,000 ml) of water. Follow your package exactly.", "illustrationAsset": "step_chlorine_1"},
+        {"stepNumber": 2, "text": "If water is cloudy or contains sediment, filter it through a clean cloth before treating.", "illustrationAsset": "step_chlorine_2"},
+        {"stepNumber": 3, "text": "Drop the correct number of tablets into the water. Stir gently to dissolve fully.", "illustrationAsset": "step_chlorine_3"},
+        {"stepNumber": 4, "text": "Wait 30 minutes before drinking. If water is cold (below 15°C) or cloudy, wait 60 minutes.", "illustrationAsset": "step_chlorine_4"}
+      ],
+      "limitations": "Does not remove sediment, chemicals, or heavy metals. Effectiveness is reduced in turbid (cloudy) water — always filter first. Has a mild chlorine taste that fades after 30 minutes of exposure to air. Does not kill Cryptosporidium.",
+      "warnings": "Never exceed the stated dosage. Chlorine tablets are not safe to consume directly.",
+      "altitudeNote": null,
+      "dosageTable": "1 tablet per 1 liter for standard tablets. Check your specific product.",
+      "illustrationAsset": "method_chlorine",
+      "sortOrder": 3
+    },
+    {
+      "id": "pm-0004-0000-0000-000000000004",
+      "name": "Iodine Treatment",
+      "resourceTier": "basic",
+      "summary": "Liquid iodine drops that kill most germs. Not for long-term use.",
+      "effectivenessLevel": "high",
+      "removesPathogens": {
+        "bacteria": true,
+        "viruses": true,
+        "protozoa": false,
+        "sediment": false,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "2% iodine solution (tincture of iodine or Betadine)", "illustrationAsset": "icon_iodine"},
+        {"name": "Measuring dropper", "illustrationAsset": "icon_dropper"},
+        {"name": "Clean container", "illustrationAsset": "icon_container"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "For clear water, add 5 drops of 2% iodine solution per liter (or per the product instructions). For cloudy water, add 10 drops per liter.", "illustrationAsset": "step_iodine_1"},
+        {"stepNumber": 2, "text": "Stir well to ensure iodine is distributed throughout the water.", "illustrationAsset": "step_iodine_2"},
+        {"stepNumber": 3, "text": "Wait 30 minutes before drinking. If water is very cold (below 15°C), wait 60 minutes.", "illustrationAsset": "step_iodine_3"},
+        {"stepNumber": 4, "text": "After waiting, water is ready to drink. The taste can be improved by adding a pinch of vitamin C powder or waiting an additional 30 minutes uncapped.", "illustrationAsset": "step_iodine_4"}
+      ],
+      "limitations": "Not recommended for pregnant women, people with thyroid conditions, or long-term use beyond 3 weeks. Does not remove Cryptosporidium. Does not remove chemicals or heavy metals.",
+      "warnings": "Do not use if pregnant, breastfeeding, or if you have thyroid problems. Not for use beyond 3 weeks.",
+      "altitudeNote": null,
+      "dosageTable": "5 drops per liter (clear water), 10 drops per liter (cloudy water)",
+      "illustrationAsset": "method_iodine",
+      "sortOrder": 4
+    },
+    {
+      "id": "pm-0005-0000-0000-000000000005",
+      "name": "Cloth Filtration",
+      "resourceTier": "basic",
+      "summary": "Removes sediment only. Must still boil or treat water after filtering.",
+      "effectivenessLevel": "low",
+      "removesPathogens": {
+        "bacteria": false,
+        "viruses": false,
+        "protozoa": false,
+        "sediment": true,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "Clean cotton cloth (sari, t-shirt, towel)", "illustrationAsset": "icon_cloth"},
+        {"name": "Two clean containers", "illustrationAsset": "icon_containers"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "Fold a clean cotton cloth (such as a sari, t-shirt, or towel) to create at least 8 layers of fabric.", "illustrationAsset": "step_cloth_1"},
+        {"stepNumber": 2, "text": "Secure the cloth over the opening of a clean container. Pour the water slowly through the cloth layers.", "illustrationAsset": "step_cloth_2"},
+        {"stepNumber": 3, "text": "Repeat the filtration 2-3 times through the same cloth for best results. Wash and dry the cloth in sunlight between uses.", "illustrationAsset": "step_cloth_3"}
+      ],
+      "limitations": "Cloth filtration only removes visible particles and sediment. It does NOT kill bacteria, viruses, or protozoa. Water filtered through cloth must still be boiled or chemically treated before drinking. This is a pre-treatment step only.",
+      "warnings": "Cloth filtration alone does not make water safe to drink. Always follow with boiling or chemical treatment.",
+      "altitudeNote": null,
+      "dosageTable": null,
+      "illustrationAsset": "method_cloth",
+      "sortOrder": 5
+    },
+    {
+      "id": "pm-0006-0000-0000-000000000006",
+      "name": "Ceramic Filter",
+      "resourceTier": "advanced",
+      "summary": "Permanent filter pot that removes most bacteria. Requires purchase.",
+      "effectivenessLevel": "high",
+      "removesPathogens": {
+        "bacteria": true,
+        "viruses": false,
+        "protozoa": true,
+        "sediment": true,
+        "chemicals": false
+      },
+      "materials": [
+        {"name": "Ceramic filter pot (purchased)", "illustrationAsset": "icon_ceramic"},
+        {"name": "Collection container", "illustrationAsset": "icon_container"},
+        {"name": "Clean brush for maintenance", "illustrationAsset": "icon_brush"}
+      ],
+      "steps": [
+        {"stepNumber": 1, "text": "Place the ceramic filter pot in its stand above a clean collection container. Ensure the filter pot is properly seated and has no cracks.", "illustrationAsset": "step_ceramic_1"},
+        {"stepNumber": 2, "text": "Fill the upper ceramic pot with water from your source. Do not pour water faster than the filter can process — about 1-3 liters per hour is normal.", "illustrationAsset": "step_ceramic_2"},
+        {"stepNumber": 3, "text": "Collect filtered water from the lower container. If your filter has a silver coating or colloidal silver treatment, this provides additional antibacterial action.", "illustrationAsset": "step_ceramic_3"},
+        {"stepNumber": 4, "text": "Clean the filter surface weekly by gently scrubbing with a clean brush under running water. Let air dry. Inspect monthly for cracks.", "illustrationAsset": "step_ceramic_4"}
+      ],
+      "limitations": "Does not remove viruses (requires colloidal silver treatment for partial virus reduction). Does not remove chemicals or heavy metals. Flow rate is slow — plan for household use, not emergency rapid supply. Requires maintenance and inspection for cracks.",
+      "warnings": "Inspect filter for cracks before each use. A cracked filter will not purify water properly.",
+      "altitudeNote": null,
+      "dosageTable": null,
+      "illustrationAsset": "method_ceramic",
+      "sortOrder": 6
+    }
+  ],
+  "defaultChecklistItems": [
+    {
+      "id": "chk-0001-0000-0000-000000000001",
+      "text": "Collect water from the safest available source",
+      "tooltipText": "Wells and springs are generally safer than rivers and ponds. Always choose the least contaminated option available.",
+      "sortOrder": 1,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0002-0000-0000-000000000002",
+      "text": "Inspect water for visible contamination signs",
+      "tooltipText": "Check for unusual color, cloudiness, oily sheen, foam, or strong smell before treating.",
+      "sortOrder": 2,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0003-0000-0000-000000000003",
+      "text": "Purify water using your available method",
+      "tooltipText": "Boiling is the most reliable method when fuel is available. Use chlorine tablets if you cannot boil.",
+      "sortOrder": 3,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0004-0000-0000-000000000004",
+      "text": "Store purified water in a clean, covered container",
+      "tooltipText": "Use a container with a narrow opening to prevent hands from touching stored water. Keep it covered at all times.",
+      "sortOrder": 4,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0005-0000-0000-000000000005",
+      "text": "Wash hands before handling water or food",
+      "tooltipText": "Wash with soap for at least 20 seconds. If no soap, use ash. Always wash after using the latrine.",
+      "sortOrder": 5,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0006-0000-0000-000000000006",
+      "text": "Verify latrines are at least 30 meters from water sources",
+      "tooltipText": "Contamination from latrines can travel through soil and groundwater. The 30-meter rule protects drinking water.",
+      "sortOrder": 6,
+      "isDeepLink": false,
+      "deepLinkTarget": null
+    },
+    {
+      "id": "chk-0007-0000-0000-000000000007",
+      "text": "Log today's water source and quality",
+      "tooltipText": "Tracking water quality over time helps identify patterns and detect when a source becomes unsafe.",
+      "sortOrder": 7,
+      "isDeepLink": true,
+      "deepLinkTarget": "newLogEntry"
+    }
+  ],
+  "tipsOfTheDay": [
+    {
+      "id": "tip-0001-0000-0000-000000000001",
+      "title": "Cover your stored water",
+      "body": "An open container invites insects, dust, and hand contact — all of which recontaminate purified water. Always keep your storage container covered.",
+      "iconName": "drop.fill",
+      "sortOrder": 1
+    },
+    {
+      "id": "tip-0002-0000-0000-000000000002",
+      "title": "Altitude affects boiling time",
+      "body": "At elevations above 2,000 meters (6,500 feet), water boils at a lower temperature. Boil for 3 minutes instead of 1 minute to ensure all pathogens are killed.",
+      "iconName": "mountain.2.fill",
+      "sortOrder": 2
+    },
+    {
+      "id": "tip-0003-0000-0000-000000000003",
+      "title": "SODIS needs clear water",
+      "body": "Solar disinfection only works if you can read a newspaper through the water bottle. Cloudy water blocks UV rays. Filter through cloth first if needed.",
+      "iconName": "sun.max.fill",
+      "sortOrder": 3
+    },
+    {
+      "id": "tip-0004-0000-0000-000000000004",
+      "title": "20 seconds of handwashing",
+      "body": "Wash your hands for at least 20 seconds with soap — about the time it takes to sing 'Happy Birthday' twice. This removes most disease-causing germs.",
+      "iconName": "hands.sparkles.fill",
+      "sortOrder": 4
+    },
+    {
+      "id": "tip-0005-0000-0000-000000000005",
+      "title": "The 30-meter rule",
+      "body": "Latrines must be at least 30 meters (100 feet) away from any water source. Contamination travels through soil and can reach groundwater closer than you think.",
+      "iconName": "ruler.fill",
+      "sortOrder": 5
+    },
+    {
+      "id": "tip-0006-0000-0000-000000000006",
+      "title": "ORS can save lives",
+      "body": "For diarrhea, mix 1 liter clean water + 6 teaspoons sugar + ½ teaspoon salt. This oral rehydration solution replaces lost fluids and can prevent death from dehydration.",
+      "iconName": "cross.case.fill",
+      "sortOrder": 6
+    },
+    {
+      "id": "tip-0007-0000-0000-000000000007",
+      "title": "Chlorine dosage matters",
+      "body": "Follow the exact dosage on your chlorine tablet package. Too little won't purify effectively; too much can be harmful. When in doubt, wait longer before drinking.",
+      "iconName": "pills.fill",
+      "sortOrder": 7
+    },
+    {
+      "id": "tip-0008-0000-0000-000000000008",
+      "title": "After a flood, all water is suspect",
+      "body": "Flood water contaminates everything it touches — including wells and pipes. After flooding, assume all local water is unsafe until properly tested or treated.",
+      "iconName": "cloud.rain.fill",
+      "sortOrder": 8
+    },
+    {
+      "id": "tip-0009-0000-0000-000000000009",
+      "title": "Water source priority",
+      "body": "When choosing a water source, prioritize in this order: protected well > spring > rainwater > flowing river > stagnant pond. The first option is usually safest.",
+      "iconName": "arrow.down.circle.fill",
+      "sortOrder": 9
+    },
+    {
+      "id": "tip-0010-0000-0000-000000000010",
+      "title": "Recognize cholera symptoms",
+      "body": "Watery diarrhea (like rice water), vomiting, and leg cramps can indicate cholera. Start ORS immediately and seek medical help — cholera can kill within hours if untreated.",
+      "iconName": "exclamationmark.triangle.fill",
+      "sortOrder": 10
+    }
+  ],
+  "contaminationIndicators": [],
+  "diseasePreventionTopics": [],
+  "filterGuides": [],
+  "preseededWaterSources": []
+}
